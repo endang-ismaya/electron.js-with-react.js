@@ -13,14 +13,14 @@
   "author": "Endang Ismaya",
   "license": "MIT",
   "devDependencies": {
-    "@babel/core": "^7.29.0",
-    "@babel/preset-react": "^7.28.5",
+    "@babel/core": "^8.0.1",
+    "@babel/preset-react": "^8.0.1",
     "@electron/packager": "^20.0.0",
     "eslint": "^9.39.0",
     "eslint-config-google": "^0.14.0",
     "eslint-plugin-react": "^7.37.5",
     "gulp": "^5.0.1",
-    "gulp-babel": "^8.0.0",
+    "gulp-babel": "^8.1.0",
     "gulp-concat": "^2.6.1",
     "react": "^19.2.5",
     "react-dom": "^19.2.5"
